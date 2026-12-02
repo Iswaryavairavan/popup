@@ -1,28 +1,29 @@
-    body {
-        background-color: rgb(212, 187, 244);
-    }
+body {
+    background-color: rgb(212, 187, 244);
+}
 
-    h1 {
-        color: rgb(206, 89, 16);
-    }
+h1 {
+    color: rgb(206, 89, 16);
+}
 
-    p {
-        font-size: 18px;
-    }
+p {
+    font-size: 18px;
+}
 
-    #three {
-        background-color: blue;
-        color: white;
-        cursor: pointer;
-    }
+#three {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
 
-    #popup {
-        background-color: rgb(176, 139, 198);
-       height: 750px;
-    }
-    table {
+#popup {
+    background-color: rgb(176, 139, 198);
+    height: 750px;
+}
+
+table {
     border-collapse: collapse;
-    margin: 20px ;
+    margin: 20px;
 }
 
 th, td {
@@ -33,4 +34,21 @@ th, td {
 
 th {
     background-color: rgb(176, 139, 198);
+}
+
+.edit-btn, .delete-btn {
+    padding: 4px 10px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.edit-btn {
+    background: #2196f3;
+}
+
+.delete-btn {
+    background: #f44336;
 }
